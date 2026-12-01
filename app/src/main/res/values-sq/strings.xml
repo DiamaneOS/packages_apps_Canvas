@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="close">Mbyll</string>
+    <string name="back">Prapa</string>
+    <string name="cancel_action">Anulo veprimin</string>
+    <string name="confirm_action">Konfirmo veprimin</string>
+    <string name="undo">Zhbëj</string>
+    <string name="redo">Ribëje</string>
+    <string name="save">Ruaj</string>
+    <string name="save_as">Ruajeni si…</string>
+    <string name="share">Shpërndaje</string>
+    <string name="more">Më shumë…</string>
+    <string name="history">Historiku</string>
+    <string name="history_original">Imazhi origjinal</string>
+    <string name="history_eraser">Goma</string>
+    <string name="history_mirror">Pasqyra</string>
+</resources>

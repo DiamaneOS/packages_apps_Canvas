@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="close">Lukk</string>
+    <string name="back">Tilbake</string>
+    <string name="cancel_action">Avbryt handling</string>
+    <string name="confirm_action">Stadfest handling</string>
+    <string name="undo">Angra</string>
+    <string name="redo">Gjer likevel</string>
+    <string name="save">Lagra</string>
+    <string name="save_as">Lagra som…</string>
+    <string name="share">Del</string>
+    <string name="more">Meir …</string>
+    <string name="history">Logg</string>
+    <string name="history_original">Opphavleg bilete</string>
+    <string name="history_eraser">Viskelêr</string>
+    <string name="history_mirror">Spegelvend</string>
+    <string name="history_mirror_horizontal">Spegelvend vassrett</string>
+    <string name="history_mirror_vertical">Spegelvend loddrett</string>
+    <string name="history_mirror_both">Spegelvend vassrett og loddrett</string>
+    <string name="category_transformation">Omform bilete</string>
+    <string name="category_drawing">Teikneverktøy</string>
+    <string name="category_adjustments">Biletjustering</string>
+    <string name="edit_mode_crop">Skjer til</string>
+    <string name="edit_mode_rotation">Rotering</string>
+    <string name="edit_mode_marker">Tusj</string>
+    <string name="edit_mode_highlighter">Merkjetusj</string>
+    <string name="edit_mode_text">Tekst</string>
+    <string name="edit_mode_brightness">Lysstyrke</string>
+    <string name="edit_mode_contrast">Kontrast</string>
+    <string name="edit_mode_saturation">Fargemetning</string>
+    <string name="edit_mode_warmth">Varme</string>
+    <string name="edit_mode_tint">Farge</string>
+    <string name="edit_mode_filters">Filter</string>
+    <string name="rotate_counterclockwise">Roter mot klokka</string>
+    <string name="rotate_clockwise">Roter med klokka</string>
+    <string name="mirror_horizontally">Spegelvend vassrett</string>
+    <string name="mirror_vertically">Spegelvend loddrett</string>
+    <string name="filter_none">Opphavleg</string>
+    <string name="filter_grey">Grå</string>
+    <string name="filter_sepia">Sepia</string>
+    <string name="filter_punch">Kraft</string>
+    <string name="filter_vintage">Gamaldags</string>
+    <string name="filter_cool">Kjølig</string>
+    <string name="filter_noir">Noir</string>
+    <string name="filter_fade">Falma</string>
+    <string name="filter_negative">Negativ</string>
+    <string name="filter_select_hint">Vel eit filter for å førehandsvisa</string>
+    <string name="filter_tap_again_to_adjust">Trykk ein gong til på det valde filteret for å justera</string>
+    <string name="color_white">Kvit</string>
+    <string name="color_black">Svart</string>
+    <string name="color_red">Raud</string>
+    <string name="color_green">Grøn</string>
+    <string name="color_blue">Blå</string>
+    <string name="color_yellow">Gul</string>
+    <string name="color_cyan">Cyan</string>
+    <string name="color_magenta">Magenta</string>
+    <string name="enter_text">Skriv inn tekst …</string>
+    <string name="text_decoration_bold">Feit</string>
+    <string name="text_decoration_italic">Kursiv</string>
+    <string name="text_decoration_underlined">Understreka</string>
+    <string name="text_decoration_strikethrough">Gjennomstreka</string>
+    <string name="text_alignment_left">Venstre</string>
+    <string name="text_alignment_center">Midten</string>
+    <string name="text_alignment_right">Høgre</string>
+    <string name="text_color_white">Kvit</string>
+    <string name="text_color_black">Svart</string>
+    <string name="text_color_red">Raud</string>
+    <string name="text_color_green">Grøn</string>
+    <string name="text_color_blue">Blå</string>
+    <string name="text_color_yellow">Gul</string>
+    <string name="text_color_cyan">Cyan</string>
+    <string name="text_color_magenta">Magenta</string>
+</resources>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="close">Chiudi</string>
+    <string name="back">Indietro</string>
+    <string name="cancel_action">Annulla operazione</string>
+    <string name="confirm_action">Conferma operazione</string>
+    <string name="undo">Annulla</string>
+    <string name="redo">Ripristina</string>
+    <string name="save">Salva</string>
+    <string name="save_as">Salva come…</string>
+    <string name="share">Condividi</string>
+    <string name="more">Altro…</string>
+    <string name="history">Cronologia</string>
+    <string name="history_original">Immagine originale</string>
+    <string name="history_eraser">Gomma</string>
+    <string name="history_mirror">Rispecchia</string>
+    <string name="history_mirror_horizontal">Specchia orizzontalmente</string>
+    <string name="history_mirror_vertical">Specchia verticalmente</string>
+    <string name="history_mirror_both">Specchia orizzontalmente e verticalmente</string>
+    <string name="category_transformation">Trasforma immagine</string>
+    <string name="category_drawing">Strumenti di disegno</string>
+    <string name="category_adjustments">Regolazioni dell\'immagine</string>
+    <string name="edit_mode_crop">Ritaglia</string>
+    <string name="edit_mode_rotation">Rotazione</string>
+    <string name="edit_mode_marker">Pennarello</string>
+    <string name="edit_mode_highlighter">Evidenziatore</string>
+    <string name="edit_mode_text">Testo</string>
+    <string name="edit_mode_brightness">Luminosità</string>
+    <string name="edit_mode_contrast">Contrasto</string>
+    <string name="edit_mode_saturation">Saturazione</string>
+    <string name="edit_mode_warmth">Calore</string>
+    <string name="edit_mode_tint">Tonalità</string>
+    <string name="edit_mode_filters">Filtri</string>
+    <string name="rotate_counterclockwise">Ruota in senso antiorario</string>
+    <string name="rotate_clockwise">Ruota in senso orario</string>
+    <string name="mirror_horizontally">Specchia orizzontalmente</string>
+    <string name="mirror_vertically">Specchia verticalmente</string>
+    <string name="filter_none">Originale</string>
+    <string name="filter_grey">Grigio</string>
+    <string name="filter_sepia">Seppia</string>
+    <string name="filter_vintage">Vintage</string>
+    <string name="filter_noir">Noir</string>
+    <string name="filter_fade">Dissolvenza</string>
+    <string name="filter_negative">Negativo</string>
+    <string name="filter_select_hint">Seleziona un filtro per l\'anteprima</string>
+    <string name="filter_tap_again_to_adjust">Tocca nuovamente il filtro selezionato per regolare</string>
+    <string name="color_white">Bianco</string>
+    <string name="color_black">Nero</string>
+    <string name="color_red">Rosso</string>
+    <string name="color_green">Verde</string>
+    <string name="color_blue">Blu</string>
+    <string name="color_yellow">Giallo</string>
+    <string name="color_cyan">Ciano</string>
+    <string name="color_magenta">Magenta</string>
+    <string name="enter_text">Inserisci testo…</string>
+    <string name="text_decoration_bold">Grassetto</string>
+    <string name="text_decoration_italic">Corsivo</string>
+    <string name="text_decoration_underlined">Sottolineato</string>
+    <string name="text_decoration_strikethrough">Barrato</string>
+    <string name="text_alignment_left">Sinistra</string>
+    <string name="text_alignment_center">Centro</string>
+    <string name="text_alignment_right">Destra</string>
+    <string name="text_color_white">Bianco</string>
+    <string name="text_color_black">Nero</string>
+    <string name="text_color_red">Rosso</string>
+    <string name="text_color_green">Verde</string>
+    <string name="text_color_blue">Blu</string>
+    <string name="text_color_yellow">Giallo</string>
+    <string name="text_color_cyan">Ciano</string>
+    <string name="text_color_magenta">Magenta</string>
+</resources>
