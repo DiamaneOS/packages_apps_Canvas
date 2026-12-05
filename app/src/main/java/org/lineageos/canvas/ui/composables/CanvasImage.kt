@@ -5,6 +5,7 @@
 
 package org.lineageos.canvas.ui.composables
 
+import android.graphics.Bitmap
 import androidx.compose.foundation.Image
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -18,6 +19,8 @@ import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.ColorFilter
+import androidx.compose.ui.graphics.asAndroidBitmap
+import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.painter.BitmapPainter
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.layout.ScaleFactor
@@ -37,7 +40,9 @@ import androidx.navigation3.ui.LocalNavAnimatedContentScope
 import org.lineageos.canvas.ext.size
 import org.lineageos.canvas.ext.times
 import org.lineageos.canvas.ui.LocalSharedTransitionScope
+import kotlin.math.max
 import kotlin.math.min
+import kotlin.math.sqrt
 
 /**
  * Image information.
@@ -217,8 +222,9 @@ fun CanvasImage(
     }
 
     val bitmapPainter = remember(imageBitmap) {
-        BitmapPainter(imageBitmap).also {
-            intrinsicSize = it.intrinsicSize
+        // The full bitmap stays what is edited, mapped and saved: only the drawn copy is smaller.
+        BitmapPainter(imageBitmap.drawable()).also {
+            intrinsicSize = imageBitmap.size.toSize()
         }
     }
 
@@ -242,3 +248,28 @@ fun CanvasImage(
 }
 
 private fun Size.takeIfValid() = takeIf { it != Size.Unspecified && it != Size.Zero }
+
+/** A view refuses to draw a bitmap over this many bytes (RecordingCanvas's limit). */
+private const val MAX_DRAWN_BYTES = 100L * 1024 * 1024
+
+/** A copy drawn in place of a larger bitmap: still more pixels than the screen has. */
+private const val DRAWN_COPY_BYTES = 32L * 1024 * 1024
+
+/**
+ * This bitmap, or a scaled copy of it when it is too large for a view to draw (a 50 MP photo is
+ * 192 MiB).
+ */
+private fun ImageBitmap.drawable(): ImageBitmap {
+    val bitmap = asAndroidBitmap()
+    val bytes = bitmap.allocationByteCount.toLong()
+    if (bytes <= MAX_DRAWN_BYTES) {
+        return this
+    }
+    val scale = sqrt(DRAWN_COPY_BYTES.toDouble() / bytes)
+    return Bitmap.createScaledBitmap(
+        bitmap,
+        max(1, (width * scale).toInt()),
+        max(1, (height * scale).toInt()),
+        true,
+    ).asImageBitmap()
+}
